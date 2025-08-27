@@ -1,0 +1,12 @@
+{
+  "name": "superdense-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "formidable": "^3.5.1",
+    "dotenv": "^16.3.1"
+  }
+}
